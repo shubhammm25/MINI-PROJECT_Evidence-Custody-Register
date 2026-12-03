@@ -1,0 +1,45 @@
+{
+  "cases": {
+    "CASE-2026-001": {
+      "case_id": "CASE-2026-001",
+      "received_at": "2026-11-28T09:00:00+00:00",
+      "submitted_by": "Internal Audit Department (R. Sharma)",
+      "description": "Workstation USB export and router log review (synthetic lab sample)."
+    },
+    "CASE-2026-002": {
+      "case_id": "CASE-2026-002",
+      "received_at": "2026-11-28T09:30:00+00:00",
+      "submitted_by": "IT Security Operations (A. Kulkarni)",
+      "description": "Browser history export from test kiosk (synthetic lab sample)."
+    }
+  },
+  "evidence": {
+    "EV-2026-001": {
+      "evidence_id": "EV-2026-001",
+      "case_id": "CASE-2026-001",
+      "original_filename": "usb_export_summary.txt",
+      "file_path": "sample_evidence/usb_export_summary.txt",
+      "file_size": 272,
+      "recorded_hash": "7c865cb1a5ed7f0fe98862e64d731d4a5ef6ce517faf85b559cd64a8ef4a85ca",
+      "registered_at": "2026-11-28T09:05:00+00:00"
+    },
+    "EV-2026-002": {
+      "evidence_id": "EV-2026-002",
+      "case_id": "CASE-2026-001",
+      "original_filename": "router_sys_snapshot.log",
+      "file_path": "sample_evidence/router_sys_snapshot.log",
+      "file_size": 260,
+      "recorded_hash": "634f5fd18038693cef31792ef17f4720f2ed491cbec27fc698debcb4d2248347",
+      "registered_at": "2026-11-28T09:08:00+00:00"
+    },
+    "EV-2026-003": {
+      "evidence_id": "EV-2026-003",
+      "case_id": "CASE-2026-002",
+      "original_filename": "browser_history_sample.csv",
+      "file_path": "sample_evidence/browser_history_sample.csv",
+      "file_size": 240,
+      "recorded_hash": "ce5885e41f8d96e5d5607231cde4137644c1ca6ef8bbd6951d1b1b5d7155658f",
+      "registered_at": "2026-11-28T09:35:00+00:00"
+    }
+  }
+}

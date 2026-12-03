@@ -1,0 +1,4 @@
+visit_id,url,title,visit_time_utc
+1,https://example.org/portal,Example Portal,2026-11-27T08:45:00Z
+2,https://example.org/docs/policy,Lab Policy Draft,2026-11-27T08:47:12Z
+3,https://example.org/downloads,Downloads Index,2026-11-27T08:49:03Z

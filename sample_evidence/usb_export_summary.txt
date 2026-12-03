@@ -1,0 +1,7 @@
+Sample USB Drive Export Summary (Synthetic Lab Data)
+Device Label: USB-EVIDENCE-01
+Capacity: 16 GB (simulated export)
+Collected Files:
+- invoice_draft_2026.pdf (simulated)
+- notes.txt (simulated)
+Export Notes: Synthetic test file created for Case Study 03 intake testing.
